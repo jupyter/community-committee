@@ -1,3 +1,0 @@
-# Charter
-
-Charter goes here!
