@@ -4,7 +4,7 @@
 practices, and happenings.**
 
 Please use this repository's issue tracker for any changes related to our policies or
-practices -- how we communicate, how we work together.
+practices.
 
 
 ## Contributing
