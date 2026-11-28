@@ -1,7 +1,6 @@
 # Jupyter Community Committee Team compass
 
-Please use this repository's issue tracker for any changes related to our policies or
-practices.
+Please use this repository's [issue tracker](https://github.com/jupyter/community-committee/issues) for Community Building any changes related to our policies or practices.
 
 
 ## Contributing
