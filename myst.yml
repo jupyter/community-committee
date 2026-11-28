@@ -13,7 +13,6 @@ project:
     - "README.md"
   toc:
     - file: "index.md"
-    - file: "charter.md"
     - file: "meeting-notes.md"
       children:
         - pattern: "meeting-notes/**/*.md"
