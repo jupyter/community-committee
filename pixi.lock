@@ -57,7 +57,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/linux-64/zstd-1.6.0-h5c3369b_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/ca-certificates-2026.11.20-hbd8a1cb_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/feedgen-1.0.0-pyhd8ed1ab_2.conda
-      - conda: https://conda.anaconda.org/conda-forge/noarch/mystmd-1.14.0-pyh5ded981_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/mystmd-1.15.0-pyh5ded981_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/python-dateutil-4.0.0-pyh5ded981_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/python-tzdata-2026.6-pyh5ded981_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/python_abi-3.14-9_cp314.conda
@@ -66,7 +66,7 @@ environments:
       osx-arm64:
       - conda: https://conda.anaconda.org/conda-forge/noarch/ca-certificates-2026.11.20-hbd8a1cb_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/feedgen-1.0.0-pyhd8ed1ab_2.conda
-      - conda: https://conda.anaconda.org/conda-forge/noarch/mystmd-1.14.0-pyh5ded981_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/mystmd-1.15.0-pyh5ded981_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/python-dateutil-4.0.0-pyh5ded981_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/python-tzdata-2026.6-pyh5ded981_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/python_abi-3.14-9_cp314.conda
@@ -737,9 +737,9 @@ packages:
   run_exports: {}
   size: 39422
   timestamp: 1735281256004
-- conda: https://conda.anaconda.org/conda-forge/noarch/mystmd-1.14.0-pyh5ded981_0.conda
-  sha256: e21046b1cceb736315be86d9b2a501899fd75fd0fcad51ab392b1a9832b4eb8b
-  md5: 7784bee8b53fd136b0b9b3db6d0c3257
+- conda: https://conda.anaconda.org/conda-forge/noarch/mystmd-1.15.0-pyh5ded981_0.conda
+  sha256: 90fbb93a373ac3319ed416f6a69fb1e3455a40120e7dd2463eb53111b1370a04
+  md5: 0b981437a816c37a0442b93ff1347c9f
   depends:
   - python >=3.11
   - nodejs >=22
@@ -747,8 +747,8 @@ packages:
   license: MIT
   license_family: MIT
   run_exports: {}
-  size: 2263371
-  timestamp: 1795781631836
+  size: 2263727
+  timestamp: 1796160856638
 - conda: https://conda.anaconda.org/conda-forge/noarch/python-dateutil-4.0.0-pyh5ded981_0.conda
   sha256: 8038f7048c97299f7fe7c8ce957da65b8ada9839afd0f66e345d3096082da975
   md5: 32ce63457e76085c204f2db1ec8fef01
