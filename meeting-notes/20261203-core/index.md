@@ -48,8 +48,8 @@ Please add new agenda items under the `New agenda items` heading!
 
 ### Agenda & notes
 
-- Review submissions for 2027 workshops 
-    - Rubric: Feasibility, impact, 
+- Review submissions for 2027 workshops
+    - Rubric: Feasibility, impact,
     - What's next:
         - Last year we used a rubric and thoroughly evaluated across several criteria and ranked them
         - Should we do something like this again?
