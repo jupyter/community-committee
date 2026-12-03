@@ -21,15 +21,21 @@ Please add new agenda items under the `New agenda items` heading!
 
 ## Attendees
 
-* Name
-* Name
-* Name
-* Name
+* Jason Grout
+* Matt Fisher
+* Serena Bonaretti
+* April Johnson
 
 
 ### Action items
 
-- [ ] ...
+- [x] Matt: Remove workshop solicitation response links from this doc
+- [x] Matt: Move evaluations of workshop proposals into spreadsheet!
+- [x] Matt: Clean up these action items to remove private workshop decision-making stuff :)
+- [ ] ?: Reach out to Narcisse to get more information, they'll need to re-apply in the next solicitation for 2027
+- [ ] ?: Reach out with acceptance of MyST & Jarrod workshops
+
+- [ ] Write a blog post about accepted workshops
 
 
 ### Standing items
@@ -42,4 +48,8 @@ Please add new agenda items under the `New agenda items` heading!
 
 ### Agenda & notes
 
-- ...
+- Review submissions for 2027 workshops 
+    - Rubric: Feasibility, impact, 
+    - What's next:
+        - Last year we used a rubric and thoroughly evaluated across several criteria and ranked them
+        - Should we do something like this again?
