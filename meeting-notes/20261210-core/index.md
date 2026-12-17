@@ -21,10 +21,8 @@ Please add new agenda items under the `New agenda items` heading!
 
 ## Attendees
 
-* Name
-* Name
-* Name
-* Name
+* Serena
+* Jason
 
 
 ### Action items
