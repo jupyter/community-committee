@@ -97,7 +97,7 @@ jobs:
     needs:
       - "setup"
     if: "needs.setup.outputs.should_create == 'true'"
-    uses: "mfisher87/hackmd-meeting-notes-action/.github/workflows/create-meeting-notes-pr.yml@main"
+    uses: "mfisher87/hackmd-meeting-notes-action/.github/workflows/create-meeting-notes-pr.yml@f57597fbd171438e6d104c38d53366a54001f647"  # main
     with:
       date: "${{ needs.setup.outputs.date }}"
       template_path: ".github/meeting-notes-templates/${{ needs.setup.outputs.kind }}.md"
@@ -133,7 +133,7 @@ jobs:
     name: "Sync notes from HackMD to PR"
     needs:
      - "sync-comment-trigger"
-    uses: "mfisher87/hackmd-meeting-notes-action/.github/workflows/sync-meeting-notes-pr.yml@main"
+    uses: "mfisher87/hackmd-meeting-notes-action/.github/workflows/sync-meeting-notes-pr.yml@f57597fbd171438e6d104c38d53366a54001f647"  # main
     with:
       pr_number: "${{ github.event.issue.number }}"
     secrets:
