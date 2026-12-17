@@ -25,19 +25,6 @@ Please add new agenda items under the `New agenda items` heading!
 * Jason
 
 
-### Action items
-
-- [ ] ...
-
-
-### Standing items
-
-- Active initiatives
-    - ...
-- Upcoming initiatives
-    - ...
-
-
 ### Agenda & notes
 
-- ...
+- The meeting occurred but no notes were taken! Poor attendance this week due to AGU
